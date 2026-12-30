@@ -36,8 +36,15 @@
       <p>Open Info → Precon updates to see the last successful check, turn nightly checks on or off, or choose Check now. Deckflow requests a refresh at 3 AM local time. If iOS delays or skips it, open Deckflow while online to catch up. New sets appear once MTGJSON lists their released Commander decks. Downloaded lists work offline and saved copies stay unchanged.</p>
     </section>
     <section>
-      <h2>Import a deck</h2>
-      <p>Open My decks, choose Import, and paste a list or select a plain-text file. Put one card on each line, with the quantity first. Select the matching format. In Commander, the first card leads unless the list includes a Commander section. Use a Sideboard heading for other formats. Enable Scryfall lookup for cards outside your local collection.</p>
+      <h2>Import decks</h2>
+      <p>Open My decks and choose Import. Paste a list, a shared deck link, or several links on separate lines. Try an Archidekt profile for its public decks. A ManaBox link shares one deck. Moxfield may block direct imports. For private or blocked decks, export plain text and use Open files to select the lists together. Direct text links must open over HTTPS without redirects or sign-in.</p>
+      <p>Put one card on each line, with the quantity first. In Commander, the first card leads unless the list includes a Commander section. Use a Sideboard heading for other formats. Review automatically looks up missing cards on Scryfall. Review the selected copies before importing. Duplicates start unchecked, and an error in one list does not prevent importing the others.</p>
+      <p>Imports check saved cards and a local Scryfall catalog first. Start comments with #. Use a quantity for new cards outside the catalog. If a provider limits requests, wait for the indicated delay and choose Retry failed links. Include the set code and collector number to request a particular printing. Rechecking a profile can reuse unchanged saved decks. To get a fresh copy, paste the individual deck link.</p>
+      <p>If Scryfall cannot find a printing from a linked deck, Deckflow may offer another printing of the same card. In a batch, these decks start unchecked. Select a deck only if you accept the replacement shown. You can save up to 500 cards per deck, including the sideboard.</p>
+    </section>
+    <section>
+      <h2>Buy a deck</h2>
+      <p>Buy deck uses Exact Printings by default. It checks Scryfall for missing product IDs and shows you which cards will use names instead. Tap the arrow beside the cart and choose Any Printing to match the entire list by name. Select a list to open TCGplayer. The *E* marker preserves etched copies when a separate product ID is available. Check other finishes and conditions there. If an edition is unavailable, edit the affected line to use the quantity and card name. Check your cart before retrying to avoid duplicates.</p>
     </section>
     <section>
       <h2>Back up a deck</h2>
